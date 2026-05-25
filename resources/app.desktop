@@ -1,0 +1,14 @@
+[Desktop Entry]
+Name=Cosmic Ext Applet Restartto
+Comment=Restart to for COSMIC DE
+Type=Application
+Icon=com.github.hypermario.cosmic-ext-applet-restartto
+Exec=cosmic-ext-applet-restartto %F
+Terminal=false
+StartupNotify=true
+Categories=COSMIC
+Keywords=COSMIC
+NoDisplay=true
+X-CosmicApplet=true
+X-CosmicHoverPopup=Auto
+MimeType=
