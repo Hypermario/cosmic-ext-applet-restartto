@@ -1,6 +1,6 @@
-# Cosmic Ext Applet Restartto
+# Cosmic Ext Applet Restart To
 
-Restart to for COSMIC DE
+"Restart To" for COSMIC DE, originaly a GNOME extension.
 
 ## Installation
 
